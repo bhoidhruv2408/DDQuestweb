@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Materials - DDQuest</title>
+    <link rel="icon" href="Images/ddquest_logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="Images/ddquest_logo.png" alt="DDQuest Logo" />
+                <span class="logo-text">DDQuest</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="materials.html">STUDY MATERIALS</a></li>
+                    <li><a href="exams.html">EXAM HELP</a></li>
+                    <li><a href="placement.html">PLACEMENT GUIDE</a></li>
+                    <li><a href="community.html">COMMUNITY</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="signup.html" class="signup-btn">Sign Up</a>
+                <i class="fa fa-bars" onclick="showMenu()"></i>
+            </div>
+        </nav>
+        <h1>Premium Study Materials</h1>
+        <p>Curated Resources for Diploma IT & COM Students</p>
+    </section>
+
+    <!-- Materials Categories -->
+    <section class="materials-categories">
+        <div class="container">
+            <h2>Browse by Category</h2>
+            <div class="category-grid">
+                <a href="#semester" class="category-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>By Semester</h3>
+                    <p>Semester-wise organized materials</p>
+                </a>
+                <a href="#subject" class="category-card">
+                    <i class="fas fa-book"></i>
+                    <h3>By Subject</h3>
+                    <p>Subject-specific resources</p>
+                </a>
+                <a href="#pyq" class="category-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>PYQ Papers</h3>
+                    <p>Previous Year Question Papers</p>
+                </a>
+                <a href="#lab" class="category-card">
+                    <i class="fas fa-flask"></i>
+                    <h3>Lab Manuals</h3>
+                    <p>Practical files and programs</p>
+                </a>
+                <a href="#notes" class="category-card">
+                    <i class="fas fa-sticky-note"></i>
+                    <h3>Handwritten Notes</h3>
+                    <p>Topper's notes</p>
+                </a>
+                <a href="#reference" class="category-card">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Reference Books</h3>
+                    <p>Recommended textbooks</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Semester Materials -->
+    <section class="semester-materials" id="semester">
+        <div class="container">
+            <h2>Semester-wise Materials</h2>
+            <div class="semester-grid">
+                <div class="semester-card">
+                    <h3>Semester 1</h3>
+                    <ul>
+                        <li><a href="#">Basic Mathematics</a></li>
+                        <li><a href="#">Basic Electronics</a></li>
+                        <li><a href="#">Programming in C</a></li>
+                        <li><a href="#">Communication Skills</a></li>
+                    </ul>
+                </div>
+                <div class="semester-card">
+                    <h3>Semester 2</h3>
+                    <ul>
+                        <li><a href="#">Applied Mathematics</a></li>
+                        <li><a href="#">Digital Electronics</a></li>
+                        <li><a href="#">Data Structures</a></li>
+                        <li><a href="#">Web Development</a></li>
+                    </ul>
+                </div>
+                <div class="semester-card">
+                    <h3>Semester 3</h3>
+                    <ul>
+                        <li><a href="#">DBMS</a></li>
+                        <li><a href="#">Operating Systems</a></li>
+                        <li><a href="#">Java Programming</a></li>
+                        <li><a href="#">Computer Networks</a></li>
+                    </ul>
+                </div>
+                <div class="semester-card">
+                    <h3>Semester 4</h3>
+                    <ul>
+                        <li><a href="#">Software Engineering</a></li>
+                        <li><a href="#">Python Programming</a></li>
+                        <li><a href="#">Mobile Computing</a></li>
+                        <li><a href="#">Cyber Security</a></li>
+                    </ul>
+                </div>
+                <div class="semester-card">
+                    <h3>Semester 5</h3>
+                    <ul>
+                        <li><a href="#">Cloud Computing</a></li>
+                        <li><a href="#">Artificial Intelligence</a></li>
+                        <li><a href="#">Web Technologies</a></li>
+                        <li><a href="#">Project Management</a></li>
+                    </ul>
+                </div>
+                <div class="semester-card">
+                    <h3>Semester 6</h3>
+                    <ul>
+                        <li><a href="#">Major Project</a></li>
+                        <li><a href="#">Industrial Training</a></li>
+                        <li><a href="#">Placement Preparation</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Materials -->
+    <section class="featured-materials">
+        <div class="container">
+            <h2>Featured This Week</h2>
+            <div class="featured-grid">
+                <div class="material-card premium">
+                    <span class="badge">Most Popular</span>
+                    <h3>GTU Important Questions 2024</h3>
+                    <p>Complete set of important questions for all subjects with solutions</p>
+                    <div class="meta">
+                        <span><i class="fas fa-download"></i> 500+ Downloads</span>
+                        <span><i class="fas fa-star"></i> 4.8/5</span>
+                    </div>
+                    <a href="#" class="download-btn">Download Now</a>
+                </div>
+                <div class="material-card">
+                    <h3>Complete C Programming Lab File</h3>
+                    <p>All programs with output and explanation</p>
+                    <div class="meta">
+                        <span><i class="fas fa-download"></i> 300+ Downloads</span>
+                    </div>
+                    <a href="#" class="download-btn">Download</a>
+                </div>
+                <div class="material-card">
+                    <h3>DBMS Notes by Semester Topper</h3>
+                    <p>Handwritten notes covering entire syllabus</p>
+                    <div class="meta">
+                        <span><i class="fas fa-download"></i> 250+ Downloads</span>
+                    </div>
+                    <a href="#" class="download-btn">Download</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="upload-section">
+        <div class="container">
+            <div class="upload-box">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <h3>Contribute to Community</h3>
+                <p>Share your notes, PYQs, or materials to help fellow students</p>
+                <button class="upload-btn">Upload Materials</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+        <div class="footer-content">
+            <!-- Same as previous footer -->
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 DDQuest Community</p>
+        </div>
+    </section>
+
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() { navLinks.style.right = "0"; }
+        function hideMenu() { navLinks.style.right = "-250px"; }
+    </script>
+</body>
+</html>
